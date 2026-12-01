@@ -21,7 +21,8 @@
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kali-linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-src="https://img.shields.io/badge/Networks-557C94?style=flat&logo=Networks&logoColor=white" />
+<img src="https://img.shields.io/badge/Networks-557C94?style=flat&logoColor=white" />
+
 </p>
 
 ---
